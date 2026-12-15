@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TOWN-X — Wear Ur Style. Discover modern men's fashion, clothing collections and custom combos.">
+  <title>TOWN-X | Wear Ur Style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">25% OFF FOR THE FIRST 100 CUSTOMERS <span>·</span> FOLLOW US ON INSTAGRAM TO QUALIFY</div>
+  <header class="header">
+    <a class="brand" href="#" aria-label="TOWN-X home">TOWN<span>-</span>X<small>WEAR UR STYLE</small></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <nav id="mainNav"><a href="#shop">Shop</a><a href="#combos">Build a Combo</a><a href="#about">Our Story</a><a href="#contact">Contact</a></nav>
+    <div class="header-actions"><button id="searchToggle" class="icon-btn" aria-label="Search">⌕</button><button id="cartToggle" class="icon-btn" aria-label="Shopping bag">BAG <b id="cartCount">0</b></button></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">THE EVERYDAY STYLE EDIT</p><h1>MAKE YOUR<br><em>OWN</em> STATEMENT.</h1><p>Style that speaks before you do. Discover everyday essentials and trend-led fits made for your own expression.</p><a class="button button-gold" href="#shop">EXPLORE COLLECTION</a></div>
+      <div class="hero-art"><div class="hero-orbit"></div><div class="hero-x">X</div><div class="hero-label">TOWN-X<br><small>WEAR UR STYLE</small></div><div class="hero-stamp">EST. 2026<br>INDIA</div></div>
+      <div class="hero-bottom"><span>01 / NEW SEASON ENERGY</span><span>BELAGAVI · INDIA</span></div>
+    </section>
+
+    <section class="benefits"><div><b>01</b><span>CURATED EVERYDAY STYLE</span></div><div><b>02</b><span>YOUR FIT, YOUR CHOICE</span></div><div><b>03</b><span>SHOP DIRECTLY WITH US</span></div></section>
+
+    <section class="section" id="shop">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR FIT</p><h2>THE COLLECTION</h2></div><p>Pieces for wherever your day takes you.</p></div>
+      <div class="shop-tools"><div class="filters" id="filters"><button class="filter active" data-category="All">All</button><button class="filter" data-category="T-Shirts">T-Shirts</button><button class="filter" data-category="Shirts">Shirts</button><button class="filter" data-category="Jeans">Jeans</button></div><input id="searchInput" type="search" placeholder="Search collection..." aria-label="Search products"></div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state hidden" id="emptyState">No products found. Try another search.</p>
+    </section>
+
+    <section class="combo" id="combos"><div class="combo-copy"><p class="eyebrow">STYLE IT YOUR WAY</p><h2>YOUR LOOK.<br>YOUR COMBO.</h2><p>Pick your favourite pieces and put together a combination that feels like you. We'll confirm availability and pricing with you on WhatsApp.</p><a class="button button-light" href="#comboBuilder">BUILD YOUR COMBO</a></div><div class="combo-number">MIX<br><span>&</span><br>MATCH</div></section>
+    <section class="section combo-builder" id="comboBuilder"><div class="section-heading"><div><p class="eyebrow">MAKE IT YOURS</p><h2>MIX & MATCH</h2></div><p>Select at least two products to create your combo.</p></div><div id="comboChoices" class="combo-choices"></div><div class="combo-footer"><span id="comboSummary">0 items selected</span><button class="button button-dark" id="comboOrder">ENQUIRE ON WHATSAPP</button></div></section>
+
+    <section class="offer"><p class="eyebrow">A LITTLE SOMETHING FOR OUR FIRST CUSTOMERS</p><h2>25% OFF</h2><p>For the first 100 customers who follow our Instagram before placing an order.</p><a class="text-link" href="#" id="instagramLink" target="_blank" rel="noopener">FOLLOW TOWN-X ON INSTAGRAM ↗</a><small>Offer eligibility will be verified when your order is confirmed.</small></section>
+
+    <section class="about section" id="about"><div class="about-mark">T<span>-</span>X</div><div><p class="eyebrow">THE TOWN-X POINT OF VIEW</p><h2>NOT JUST WHAT YOU WEAR.<br><em>HOW YOU WEAR IT.</em></h2><p>TOWN-X is built around self-expression, confident everyday style and the freedom to find your own fit. We're starting in Belagavi, with a bigger vision to reach across India.</p></div></section>
+  </main>
+
+  <footer id="contact"><div class="footer-top"><a class="brand brand-footer" href="#">TOWN<span>-</span>X<small>WEAR UR STYLE</small></a><p>Find your fit. Own your style.</p><a class="button button-gold" id="contactWhatsApp" href="#">CHAT WITH US</a></div><div class="footer-bottom"><span>© <span id="year"></span> TOWN-X. ALL RIGHTS RESERVED.</span><span><a href="#about">ABOUT</a><a href="#contact">CONTACT</a><a href="#" id="footerInstagram">INSTAGRAM</a><a href="admin.html">ADMIN</a></span></div></footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div><aside class="cart-drawer" id="cartDrawer"><div class="drawer-head"><h3>YOUR BAG</h3><button id="closeCart" class="icon-btn">✕</button></div><div id="cartItems"></div><div class="cart-bottom"><p id="cartTotal">Total: ₹0</p><button id="checkout" class="button button-dark full">ORDER ON WHATSAPP</button><small>We'll confirm stock, delivery and final payment details with you.</small></div></aside>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body></html>
