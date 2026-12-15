@@ -1,7 +1,7 @@
 /* TOWN-X storefront. Update the settings below before publishing. */
 const CONFIG = {
-  whatsappNumber: "91XXXXXXXXXX", // Replace with your WhatsApp number, including country code; digits only.
-  instagramUrl: "https://www.instagram.com/your_instagram_id/", // Replace with your Instagram profile.
+  whatsappNumber: "919035486957", // Replace with your WhatsApp number, including country code; digits only.
+  instagramUrl: "https://www.instagram.com/town_xwear/", // Replace with your Instagram profile.
   adminPage: "admin.html"
 };
 const KEY="townx_products_v1", CART="townx_cart_v1";
